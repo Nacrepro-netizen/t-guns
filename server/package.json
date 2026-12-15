@@ -1,0 +1,12 @@
+{
+  "name": "tguns-multiplayer-server",
+  "version": "1.0.0",
+  "description": "Dedicated WebSocket multiplayer relay server for T-GUNS Online",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
